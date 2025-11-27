@@ -1,18 +1,9 @@
-## Getting Started
+# Rotmaxxer
+A non markov chain implementation of a brain rot sentence generator that runs in CLI. Uses a combination of markov chain, word type identification and replacement to generate text. Why make this? Cuz funni also kind of a good challenge.
 
-Welcome to the VS Code Java world. Here is a guideline to help you get started to write Java code in Visual Studio Code.
-
-## Folder Structure
-
-The workspace contains two folders by default, where:
-
-- `src`: the folder to maintain sources
-- `lib`: the folder to maintain dependencies
-
-Meanwhile, the compiled output files will be generated in the `bin` folder by default.
-
-> If you want to customize the folder structure, open `.vscode/settings.json` and update the related settings there.
-
-## Dependency Management
-
-The `JAVA PROJECTS` view allows you to manage your dependencies. More details can be found [here](https://github.com/microsoft/vscode-java-dependency#manage-dependencies).
+How it works:
+1. A markov chain is trained with normal `sentences.txt`
+2. The markov chain generates a paragraph
+3. The paragraph is then is digested by `textDigester.java`, Which randomly identifies words such as nouns or adverbs and then replace them with their type `ie: creating => verb`
+4. The text output from `textDigester.java` is then rotiffied by `rottifyText.java`, `ie: verb => mewwing`
+5. Voila brain rot!

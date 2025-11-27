@@ -1,4 +1,4 @@
-public class RotMaxxer {
+public class rotMaxxer {
     public static void main(String[] args) throws Exception {
         System.out.println("Hello, World!");
     }
