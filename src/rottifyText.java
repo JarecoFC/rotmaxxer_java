@@ -61,9 +61,9 @@ public class rottifyText {
 
             if (wordBefore.equals(",")) {
                 finalString.add(changeCaseFL(sentenceList[i], 1));
-            } else if (wordBefore.equals(".")||wordBefore.equals("!")||wordBefore.equals("?")) {
+            } else if (wordBefore.equals(".") || wordBefore.equals("!")||wordBefore.equals("?")) {
                 finalString.add("\n\n"+changeCaseFL(sentenceList[i], 1));
-            } else if (wordAfter.equals(",") || wordAfter.equals(".")) {
+            } else if (wordAfter.equals(";")||wordAfter.equals(":") ||wordAfter.equals(",") || wordAfter.equals(".")) {
                 finalString.add(changeCaseFL(sentenceList[i], 2)+" ");
             } else if (i == 0) {
                 finalString.add(changeCaseFL(sentenceList[i], 1));
