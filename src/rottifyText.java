@@ -27,15 +27,7 @@ public class rottifyText {
                 sentenceList[i] = randomWord(br_determiner);
 
             } else if (sentenceList[i].equals("noun")) {
-                if (textDigester.maybe()) {
-                    sentenceList[i] = maxxify(randomWord(br_nouns));
-                } else if (textDigester.maybe()) {
-                    sentenceList[i] = gigaffy(randomWord(br_nouns));
-                } else if (textDigester.maybe()) {
-                    sentenceList[i] = sloppify(randomWord(br_nouns));
-                } else if (textDigester.maybe()) {
                     sentenceList[i] = randomWord(br_nouns);
-                }
 
             } else if (sentenceList[i].equals("preposition")) {
                 sentenceList[i] = randomWord(br_prepositions);

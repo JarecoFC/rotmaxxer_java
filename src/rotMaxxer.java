@@ -6,6 +6,7 @@ public class rotMaxxer {
         Scanner scan = new Scanner(System.in);
 
         mChain.markovTrain(textDigester.buildListSentence("src/words/sentences.txt"));
+        mChain.markovTrain(textDigester.buildListSentence("src/words/sentences_handouts.txt"));
 
         System.out.println("\n>> How much brain rot do you want?");
         System.out.print("> ");
