@@ -15,7 +15,7 @@ public class rotMaxxer {
 
         System.out.println(">> Alright!!! Time to rot your brain " + amount + " times");
         System.out.println(">> Rotmaxxer is thinking............\n");
-        Thread.sleep(3000);
+        //Thread.sleep(3000);
 
         String[] generatedText = mChain.markovGenerate("The", amount);
         String[] replacedText = textDigester.buildReplacedSentence(generatedText);

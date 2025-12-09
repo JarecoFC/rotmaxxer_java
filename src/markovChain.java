@@ -22,6 +22,8 @@ public class markovChain {
 
             connections.computeIfAbsent(cWord, k -> new ArrayList<>()).add(nWord);
         }
+
+        System.out.println(connections);
     }
 
     public String[] markovGenerate(String startWord, int length) {
