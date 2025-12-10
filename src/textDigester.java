@@ -10,7 +10,7 @@ import java.util.Scanner;
 
 public class textDigester {
 
-    // Turn src/words
+    // Usually for turning src/words/any.txt into a array of words
     public static String[] buildListWords(String pathToFile) {
         ArrayList<String> words = new ArrayList<>();
 
@@ -27,6 +27,9 @@ public class textDigester {
         return buildList;
     }
 
+    // Turns whatever text files you dump into src/sentences/
+    // Into usable array of text for the markov chain
+    // Also handles special characters weirdly
     public static String[] buildListSentence(String pathToFile) {
         ArrayList<String> digestedSentence = new ArrayList<>();
         String word, specialChar;
@@ -62,6 +65,8 @@ public class textDigester {
         return buildList;
     }
 
+    // Makes some words into a word type
+    // So rottifyText can replace them into brainrot words
     public static String[] buildReplacedSentence(String[] sentenceList) {
         ArrayList<String> digestedSentence = new ArrayList<>();
         String[] adjective = buildListWords("src/words/adjectives.txt");
@@ -99,6 +104,8 @@ public class textDigester {
         return buildList;
     }
 
+    // True or false? or true or idk
+    // Maybe?
     public static boolean maybe() {
         int random = (int) ((Math.random() * (2 - 0)) + 0);
         if (random >= 1) {

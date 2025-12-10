@@ -2,6 +2,7 @@ import java.util.ArrayList;
 
 public class rottifyText {
 
+    // Brainrottify the text from the markov chain + text disgester
     public static String[] rotiffyText(String[] sentenceList) {
         ArrayList<String> finalString = new ArrayList<>();
         String[] br_adjective = textDigester.buildListWords("src/words/brainrot/br_adjectives.txt");
@@ -77,6 +78,10 @@ public class rottifyText {
         return buildList;
     }
 
+    // Handles words. Gives out a random word depending on the list
+    // Also maxxifies them (mew => mewmaxxing)
+    // Sloppify (mew => mewslop)
+    // etc
     public static String randomWord(String[] inputList) {
         int random = (int) ((Math.random() * (inputList.length - 0)) + 0);
 
