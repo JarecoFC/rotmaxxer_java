@@ -10,6 +10,7 @@ import java.util.Scanner;
 
 public class textDigester {
 
+    // Turn src/words
     public static String[] buildListWords(String pathToFile) {
         ArrayList<String> words = new ArrayList<>();
 
@@ -28,14 +29,28 @@ public class textDigester {
 
     public static String[] buildListSentence(String pathToFile) {
         ArrayList<String> digestedSentence = new ArrayList<>();
-        String word;
+        String word, specialChar;
 
         try {
             File file = new File(pathToFile);
             Scanner scan = new Scanner(file);
             while (scan.hasNext()) {
                 word = scan.next();
-                digestedSentence.add(word);
+                specialChar = word.replaceAll("([a-zA-Z0-9]|“|”|\\(|\\)| )", "");
+
+                if (!specialChar.equals("")) {
+                    if (specialChar.equals("-") || specialChar.equals("—")) {
+                        continue;
+                    }
+
+                    for (int a = 0; a < specialChar.length(); a++) {
+                        char c = specialChar.charAt(a);
+                        digestedSentence.add(String.valueOf(c));
+                    }
+                } else {
+                    digestedSentence.add(word.replaceAll("(“|”|\\(|\\)| )", ""));
+                }
+
             }
 
             scan.close();
