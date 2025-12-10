@@ -1,3 +1,2 @@
 /bin
-sentences_handouts.txt
-src/sentences
+src/sentences/*.txt
