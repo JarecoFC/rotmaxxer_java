@@ -1,3 +1,7 @@
+> [!NOTE]
+> This project is considered already done. Too lazy to change anything more
+
+
 # Rotmaxxer
 A markov chain implementation of a brain rot sentence generator that runs in CLI. Uses a combination of markov chain, word type identification and replacement to generate text. Why make this? Cuz funni also kind of a good challenge.
 
