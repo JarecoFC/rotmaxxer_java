@@ -1,5 +1,5 @@
 > [!NOTE]
-> This project is considered already done. Too lazy to change anything more
+> This project is considered already done. Too lazy to change anything more. Although i may add stuff on the brainrot word list sometimes.
 
 
 # Rotmaxxer
